@@ -1,0 +1,5 @@
+@EndUserText.label: 'Activity Service'
+define service ZSERV_ACTIVITY {
+  expose ZCDS_ACHEAD;
+  expose ZCDS_ACITEM;
+}
